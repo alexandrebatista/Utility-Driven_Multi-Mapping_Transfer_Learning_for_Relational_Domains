@@ -393,10 +393,14 @@ Listed so you do not rediscover them the hard way.
 ## 13. Citation
 
 ```bibtex
-@mastersthesis{TODO2026utility,
-  title  = {Utility-Driven Multi-Mapping Transfer Learning for Relational Domains},
-  author = {TODO},
-  school = {COPPE/UFRJ},
-  year   = {2026}
+@mastersthesis{silva2026utility,
+  title   = {Utility-Driven Multi-Mapping Transfer Learning for Relational Domains},
+  author  = {Silva, Alexandre Luis Batista da},
+  type    = {{M.Sc.} dissertation},
+  school  = {COPPE, Universidade Federal do Rio de Janeiro},
+  address = {Rio de Janeiro, Brazil},
+  month   = dec,
+  year    = {2026},
+  url     = {https://pesc.coppe.ufrj.br/uploadfile/publicacao/Dissert_Alexandre_Luis_Batista_da_Silva.pdf}
 }
 ```
